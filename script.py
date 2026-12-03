@@ -7,8 +7,9 @@ def mouse_toggle():
     if not holding:
         pyautogui.mouseDown()
         holding = True
-    if holding:
-        return
+    else:
+        pyautogui.mouseUp()
+        holding = False
 
 keyboard.add_hotkey('ctrl+h', mouse_toggle)
 
